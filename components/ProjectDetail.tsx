@@ -210,7 +210,7 @@ export function ProjectDetail({ project: p }: { project: Project }) {
                   spacious={active?.id === 'landing-page'}
                   masonry={active?.id === 'gallery'}
                   flatText={p.id === 'k-tech'}
-                  wideIntro={p.id === 'k-tech'}
+                  wideIntro={p.id === 'k-tech' || p.id === 'copywriter'}
                   bulletItems={p.id === 'k-tech'}
                 />
               );
