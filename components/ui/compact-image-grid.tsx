@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
+import Image from 'next/image';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { t, type Lang, type GalleryItem } from '@/lib/content';
 import { tabSpring } from '@/lib/motion';
@@ -51,8 +52,10 @@ export function CompactImageGrid({
    *  detail shots meant to be seen large, e.g. product packaging. 'grid3':
    *  2 cols mobile/tablet, 3 cols desktop — a mid-size photo set (e.g. an
    *  event recap gallery) that's too many for 'split' but reads better at
-   *  3-wide than 'grid's 4-wide on desktop. */
-  layout?: 'row' | 'grid' | 'split' | 'grid3';
+   *  3-wide than 'grid's 4-wide on desktop. 'grid6': 2 cols mobile, 3
+   *  tablet, 6 desktop — a large event-recap gallery meant to read as a
+   *  dense photo wall (e.g. Cre8Vibe's Event Gallery). */
+  layout?: 'row' | 'grid' | 'split' | 'grid3' | 'grid6';
 }) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const [mounted, setMounted] = useState(false);
@@ -147,9 +150,11 @@ export function CompactImageGrid({
             ? 'grid grid-cols-2 gap-3 lg:grid-cols-4'
             : layout === 'grid3'
               ? 'grid grid-cols-2 gap-3 lg:grid-cols-3'
-              : layout === 'split'
-                ? 'grid grid-cols-1 gap-4'
-                : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
+              : layout === 'grid6'
+                ? 'grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6'
+                : layout === 'split'
+                  ? 'grid grid-cols-1 gap-4'
+                  : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
         }
       >
         {items.map(([src, caption], i) => {
@@ -167,8 +172,20 @@ export function CompactImageGrid({
                 layout === 'split' ? 'aspect-[16/10] w-full' : 'aspect-[4/3]'
               }`}
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={src} alt={alt} loading="lazy" className="h-full w-full object-cover" />
+              <Image
+                src={src}
+                alt={alt}
+                fill
+                loading="lazy"
+                sizes={
+                  layout === 'grid6'
+                    ? '(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw'
+                    : layout === 'split'
+                      ? '100vw'
+                      : '(min-width: 1024px) 25vw, 50vw'
+                }
+                className="object-cover"
+              />
             </motion.button>
           );
         })}

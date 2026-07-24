@@ -104,7 +104,7 @@ function PanelContent({
               {t(panel.galleryTitle, lang)}
             </h4>
           )}
-          <CompactImageGrid items={panel.gallery} lang={lang} gridId={panel.id} layout={galleryLayout} />
+          <CompactImageGrid items={panel.gallery} lang={lang} gridId={panel.id} layout={panel.galleryLayout ?? galleryLayout} />
         </div>
       )}
 

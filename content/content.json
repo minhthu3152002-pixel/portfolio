@@ -2248,7 +2248,7 @@
                     ["/previews/event-featured-2.jpg", ""],
                     ["/previews/event-featured-3.jpg", ""],
                     ["/previews/event-featured-4.jpg", ""],
-                    ["/previews/event-featured-5.JPG", ""],
+                    ["/previews/event-featured-5.jpg", ""],
                     ["/previews/event-featured-6.jpg", ""],
                     ["/previews/event-featured-7.jpg", ""],
                     ["/previews/event-featured-8.jpg", ""]
@@ -3233,6 +3233,25 @@
                           "thumbnail": "/previews/university-event-material-4.png",
                           "pdfUrl": "/previews/university-event-material-4.pdf"
                         }
+                      ],
+                      "galleryLayout": "grid6",
+                      "galleryTitle": {
+                        "en": "Event Gallery",
+                        "vi": "Thư viện ảnh sự kiện"
+                      },
+                      "gallery": [
+                        ["/previews/university-event-photo-1.jpg", null],
+                        ["/previews/university-event-photo-2.jpg", null],
+                        ["/previews/university-event-photo-3.jpg", null],
+                        ["/previews/university-event-photo-4.jpg", null],
+                        ["/previews/university-event-photo-5.jpg", null],
+                        ["/previews/university-event-photo-6.jpg", null],
+                        ["/previews/university-event-photo-7.jpg", null],
+                        ["/previews/university-event-photo-8.jpg", null],
+                        ["/previews/university-event-photo-9.jpg", null],
+                        ["/previews/university-event-photo-10.jpg", null],
+                        ["/previews/university-event-photo-11.jpg", null],
+                        ["/previews/university-event-photo-12.jpg", null]
                       ]
                     },
                     {

@@ -227,6 +227,12 @@ export type SwitcherPanel = {
   materials?: MaterialItem[];
   galleryTitle?: Localized;
   gallery?: GalleryItem[];
+  /** Per-panel override of the switcher block's `galleryLayout` — for a
+   *  switcher whose panels need different gallery layouts (e.g. one panel's
+   *  gallery reads best as a big single-column strip, another's as a dense
+   *  6-wide photo wall). Falls back to the block-level `galleryLayout` when
+   *  unset. */
+  galleryLayout?: 'row' | 'grid' | 'split' | 'grid3' | 'grid6';
   /** Asymmetric hero+grid gallery (e.g. a final visual next to a compact
    *  behind-the-scenes grid). When set, renders instead of `gallery`. The
    *  hero shows at its natural aspect ratio (never cropped); `splitGrid`
