@@ -227,6 +227,12 @@ export type SwitcherPanel = {
   materials?: MaterialItem[];
   galleryTitle?: Localized;
   gallery?: GalleryItem[];
+  /** Asymmetric hero+grid gallery (e.g. a final visual next to a compact
+   *  behind-the-scenes grid). When set, renders instead of `gallery`. The
+   *  hero shows at its natural aspect ratio (never cropped); `splitGrid`
+   *  items may be cropped (object-cover). */
+  splitHero?: GalleryItem;
+  splitGrid?: GalleryItem[];
 };
 
 /** A chip-based content switcher: one heading, N chips, one panel visible
@@ -234,11 +240,12 @@ export type SwitcherPanel = {
  *  Facebook Growth page switcher). `galleryLayout` controls every panel's
  *  gallery: 'row' (default) is a single-line creative-proof strip that
  *  scrolls on mobile; 'grid' wraps into a full grid (e.g. a page's full
- *  results gallery, not just a few proof shots). */
+ *  results gallery, not just a few proof shots); 'split' is one full-width
+ *  image per row; 'grid3' wraps into a 3-column desktop grid. */
 export type MetaAdsSwitcherBlock = {
   type: 'metaAdsSwitcher';
   heading: Localized;
-  galleryLayout?: 'row' | 'grid';
+  galleryLayout?: 'row' | 'grid' | 'split' | 'grid3';
   panels: SwitcherPanel[];
 };
 

@@ -7,6 +7,10 @@ import { ChevronLeft, ChevronRight, ExternalLink, X } from 'lucide-react';
 import { t, type Lang, type MaterialItem } from '@/lib/content';
 import { tabSpring } from '@/lib/motion';
 
+/** ~2x slower than tabSpring's ~0.35s settle — used only for the
+ *  thumbnail-to-lightbox morph (layoutId), not the hover lift. */
+const morphTransition = { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const };
+
 /** Modal image: blurred while loading, sharpens once the browser paints it. */
 function ModalImage({ src, alt }: { src: string; alt: string }) {
   const [loaded, setLoaded] = useState(false);
@@ -71,7 +75,7 @@ export function MaterialsGrid({ items, lang, gridId }: { items: MaterialItem[]; 
         >
           <motion.div
             layoutId={`mat-${gridId}-${openIdx}`}
-            transition={tabSpring}
+            transition={morphTransition}
             onClick={(e) => e.stopPropagation()}
             className="liquid-glass flex flex-col items-center gap-4 overflow-hidden rounded-[24px] p-4"
           >
@@ -142,7 +146,7 @@ export function MaterialsGrid({ items, lang, gridId }: { items: MaterialItem[]; 
               layoutId={`mat-${gridId}-${i}`}
               onClick={() => setOpenIdx(i)}
               whileHover={{ y: -2 }}
-              transition={tabSpring}
+              transition={{ layout: morphTransition, default: tabSpring }}
               aria-label={t(item.title, lang)}
               className="relative aspect-[3/4] overflow-hidden rounded-[16px] border border-white/50 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04),0_6px_16px_rgba(0,0,0,0.06)]"
             >

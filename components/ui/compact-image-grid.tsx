@@ -46,10 +46,13 @@ export function CompactImageGrid({
   /** 'row' (default): fit all items on one line, scrolling on mobile —
    *  used for the Meta Ads switcher's creative-proof strips. 'grid': a
    *  fixed wrapping grid (2 cols mobile/tablet, 4 desktop) — used for a
-   *  standalone photo gallery like the Featured Case section. 'split': 1 col
-   *  mobile, 2 cols tablet+ — for a small even-count gallery (e.g. 2 items)
-   *  that should stack on mobile rather than squeeze into 2 tiny columns. */
-  layout?: 'row' | 'grid' | 'split';
+   *  standalone photo gallery like the Featured Case section. 'split': one
+   *  full-width image per row (wide 16/10 crop) — for a small gallery of
+   *  detail shots meant to be seen large, e.g. product packaging. 'grid3':
+   *  2 cols mobile/tablet, 3 cols desktop — a mid-size photo set (e.g. an
+   *  event recap gallery) that's too many for 'split' but reads better at
+   *  3-wide than 'grid's 4-wide on desktop. */
+  layout?: 'row' | 'grid' | 'split' | 'grid3';
 }) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const [mounted, setMounted] = useState(false);
@@ -142,9 +145,11 @@ export function CompactImageGrid({
         className={
           layout === 'grid'
             ? 'grid grid-cols-2 gap-3 lg:grid-cols-4'
-            : layout === 'split'
-              ? 'grid grid-cols-1 gap-3 sm:grid-cols-2'
-              : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
+            : layout === 'grid3'
+              ? 'grid grid-cols-2 gap-3 lg:grid-cols-3'
+              : layout === 'split'
+                ? 'grid grid-cols-1 gap-4'
+                : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
         }
       >
         {items.map(([src, caption], i) => {
@@ -158,10 +163,12 @@ export function CompactImageGrid({
               whileHover={{ y: -2 }}
               transition={tabSpring}
               aria-label={alt || 'Open image'}
-              className="relative aspect-[4/3] overflow-hidden rounded-[16px] border border-white/50 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04),0_6px_16px_rgba(0,0,0,0.06)]"
+              className={`relative overflow-hidden rounded-[16px] border border-white/50 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04),0_6px_16px_rgba(0,0,0,0.06)] ${
+                layout === 'split' ? 'aspect-[16/10] w-full' : 'aspect-[4/3]'
+              }`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={src} alt={alt} className="h-full w-full object-cover" />
+              <img src={src} alt={alt} loading="lazy" className="h-full w-full object-cover" />
             </motion.button>
           );
         })}

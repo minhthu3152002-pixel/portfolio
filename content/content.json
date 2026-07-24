@@ -3329,16 +3329,20 @@
         {
           "enabled": true,
           "id": "internal-events",
-          "label": {
+          "eyebrow": {
             "en": "Internal Events",
-            "vi": "Sự kiện nội bộ"
+            "vi": "Internal Events"
+          },
+          "label": {
+            "en": "Internal Engagement",
+            "vi": "Gắn kết nội bộ"
           },
           "groups": [
             {
               "enabled": true,
               "title": {
-                "en": "Internal Events",
-                "vi": "Sự kiện nội bộ"
+                "en": "Internal Engagement",
+                "vi": "Gắn kết nội bộ"
               },
               "blocks": [
                 {
@@ -3346,9 +3350,161 @@
                   "prose": true,
                   "items": [
                     {
-                      "en": "Internal activities I helped ideate, plan and execute to strengthen connection and improve the member experience within the organization.",
-                      "vi": "Các hoạt động nội bộ mình tham gia lên ý tưởng, lập kế hoạch và triển khai nhằm tăng kết nối và trải nghiệm của thành viên trong tổ chức."
+                      "en": "Beyond project work, I also help plan and run internal activities that bring the team closer together and make everyday work life a little more fun — from small team rituals to seasonal celebrations.",
+                      "vi": "Bên cạnh công việc dự án, mình còn tham gia lên kế hoạch và tổ chức các hoạt động nội bộ giúp gắn kết đội nhóm và làm không khí làm việc hằng ngày vui hơn — từ những hoạt động nhỏ định kỳ đến các dịp lễ cuối năm."
                     }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "title": {
+                    "en": "My Contribution",
+                    "vi": "Đóng góp của mình"
+                  },
+                  "items": [
+                    {
+                      "en": "Brainstormed activity concepts and pitched them to the team lead for approval",
+                      "vi": "Lên ý tưởng hoạt động và trình bày với quản lý để duyệt triển khai"
+                    },
+                    {
+                      "en": "Planned timelines, budgets and logistics for each activity",
+                      "vi": "Lập kế hoạch thời gian, ngân sách và hậu cần cho từng hoạt động"
+                    },
+                    {
+                      "en": "Designed the visuals and materials used to promote and run each activity",
+                      "vi": "Thiết kế hình ảnh và tài liệu truyền thông cho từng hoạt động"
+                    },
+                    {
+                      "en": "Coordinated with team members on the day to keep everything running smoothly",
+                      "vi": "Phối hợp với các thành viên trong ngày diễn ra để hoạt động diễn ra suôn sẻ"
+                    },
+                    {
+                      "en": "Collected feedback after each activity to improve the next one",
+                      "vi": "Thu thập phản hồi sau mỗi hoạt động để cải thiện cho lần sau"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "enabled": true,
+              "title": null,
+              "blocks": [
+                {
+                  "type": "metaAdsSwitcher",
+                  "heading": {
+                    "en": "Featured Activity",
+                    "vi": "Hoạt động nổi bật"
+                  },
+                  "galleryLayout": "grid3",
+                  "panels": [
+                    {
+                      "id": "secret-santa",
+                      "chipLabel": {
+                        "en": "Secret Santa & Employee Recognition",
+                        "vi": "Secret Santa & Vinh danh nhân viên"
+                      },
+                      "title": {
+                        "en": "Secret Santa & Employee Recognition",
+                        "vi": "Secret Santa & Vinh danh nhân viên"
+                      },
+                      "description": {
+                        "en": "A year-end activity combining a Secret Santa gift exchange with a moment to recognize the team's contributions throughout the year.",
+                        "vi": "Hoạt động cuối năm kết hợp trao quà Secret Santa và vinh danh những đóng góp của các thành viên trong suốt một năm hoạt động."
+                      },
+                      "bullets": [
+                        {
+                          "en": "Organized the Secret Santa gift matching and exchange for all members",
+                          "vi": "Tổ chức bốc thăm và trao đổi quà Secret Santa cho toàn bộ thành viên"
+                        },
+                        {
+                          "en": "Planned the recognition segment, including award categories and a short write-up for each honoree",
+                          "vi": "Lên kế hoạch phần vinh danh, bao gồm các hạng mục giải thưởng và nội dung giới thiệu từng cá nhân"
+                        },
+                        {
+                          "en": "Prepared the event space, gifts and recognition materials on the day",
+                          "vi": "Chuẩn bị không gian sự kiện, quà tặng và tài liệu vinh danh trong ngày diễn ra"
+                        },
+                        {
+                          "en": "Hosted the gift-exchange and recognition segments to keep the energy up",
+                          "vi": "Dẫn dắt phần trao quà và vinh danh để giữ không khí sôi động"
+                        }
+                      ],
+                      "gallery": [
+                        ["/previews/internal-secretsanta-1.jpeg", null],
+                        ["/previews/internal-secretsanta-2.jpeg", null],
+                        ["/previews/internal-secretsanta-3.jpeg", null],
+                        ["/previews/internal-secretsanta-4.jpeg", null],
+                        ["/previews/internal-secretsanta-5.jpeg", null]
+                      ]
+                    },
+                    {
+                      "id": "christmas-photoshoot",
+                      "chipLabel": {
+                        "en": "Christmas Concept Photoshoot",
+                        "vi": "Chụp ảnh concept Giáng sinh"
+                      },
+                      "title": {
+                        "en": "Christmas Concept Photoshoot",
+                        "vi": "Chụp ảnh concept Giáng sinh"
+                      },
+                      "description": {
+                        "en": "A concept photoshoot to create the team's Christmas visual — from mood board to on-set styling and shooting the final campaign image.",
+                        "vi": "Buổi chụp ảnh concept nhằm tạo ra hình ảnh Giáng sinh của đội nhóm — từ lên mood board, dàn dựng đến chụp hình ảnh chính thức."
+                      },
+                      "bullets": [
+                        {
+                          "en": "Developed the concept and mood board for the shoot",
+                          "vi": "Lên concept và mood board cho buổi chụp"
+                        },
+                        {
+                          "en": "Sourced props, styling and set decoration",
+                          "vi": "Chuẩn bị đạo cụ, trang phục và trang trí bối cảnh"
+                        },
+                        {
+                          "en": "Directed the shoot on-site, coordinating talent and camera angles",
+                          "vi": "Trực tiếp chỉ đạo buổi chụp, phối hợp người mẫu và góc máy"
+                        },
+                        {
+                          "en": "Selected and finalized the campaign visual from the shoot",
+                          "vi": "Chọn lọc và hoàn thiện hình ảnh chính thức từ buổi chụp"
+                        }
+                      ],
+                      "splitHero": ["/previews/internal-xmas-final.png", null],
+                      "splitGrid": [
+                        ["/previews/internal-xmas-bts-2.jpeg", null],
+                        ["/previews/internal-xmas-bts-3.jpeg", null],
+                        ["/previews/internal-xmas-bts-4.jpeg", null]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "enabled": true,
+              "title": {
+                "en": "Feedback",
+                "vi": "Phản hồi"
+              },
+              "blocks": [
+                {
+                  "type": "text",
+                  "prose": true,
+                  "items": [
+                    {
+                      "en": "A few notes from teammates after these activities — always a nice reminder that the small things add up.",
+                      "vi": "Một vài lời nhắn từ đồng nghiệp sau các hoạt động — luôn là lời nhắc nhẹ nhàng rằng những điều nhỏ cũng có giá trị."
+                    }
+                  ]
+                },
+                {
+                  "type": "gallery",
+                  "items": [
+                    ["/previews/internal-feedback-1.png", null],
+                    ["/previews/internal-feedback-2.png", null],
+                    ["/previews/internal-feedback-3.png", null],
+                    ["/previews/internal-feedback-4.png", null]
                   ]
                 }
               ]

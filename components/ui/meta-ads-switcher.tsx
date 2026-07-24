@@ -15,6 +15,7 @@ import { LivePreview } from '@/components/ui/live-preview';
 import { CompactImageGrid } from '@/components/ui/compact-image-grid';
 import { KpiCardGrid } from '@/components/ui/kpi-card-grid';
 import { MaterialsGrid } from '@/components/ui/materials-grid';
+import { SplitHeroGallery } from '@/components/ui/split-hero-gallery';
 import { reveal, viewportOnce, tabSpring } from '@/lib/motion';
 
 function PanelColumnsRow({ panel, lang }: { panel: NonNullable<SwitcherPanel['columns']>; lang: Lang }) {
@@ -44,7 +45,7 @@ function PanelContent({
 }: {
   panel: SwitcherPanel;
   lang: Lang;
-  galleryLayout?: 'row' | 'grid';
+  galleryLayout?: 'row' | 'grid' | 'split' | 'grid3';
 }) {
   return (
     <div className="space-y-8">
@@ -104,6 +105,17 @@ function PanelContent({
             </h4>
           )}
           <CompactImageGrid items={panel.gallery} lang={lang} gridId={panel.id} layout={galleryLayout} />
+        </div>
+      )}
+
+      {panel.splitHero && panel.splitGrid && panel.splitGrid.length > 0 && (
+        <div>
+          {panel.galleryTitle && (
+            <h4 className="mb-4 text-[1.05rem] font-bold tracking-[-0.01em] text-text">
+              {t(panel.galleryTitle, lang)}
+            </h4>
+          )}
+          <SplitHeroGallery hero={panel.splitHero} grid={panel.splitGrid} lang={lang} gridId={panel.id} />
         </div>
       )}
     </div>
