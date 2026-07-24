@@ -189,23 +189,43 @@ export type PanelColumns = {
   rightItems: Localized[];
 };
 
+/** One item in a switcher panel's "materials" grid: a downloadable document
+ *  (e.g. an event script or rules PDF) represented by a thumbnail image —
+ *  click opens a lightbox with a larger thumbnail + a button to open the
+ *  actual file (`pdfUrl`) in a new tab. */
+export type MaterialItem = {
+  title: Localized;
+  subtitle?: Localized;
+  thumbnail: string;
+  pdfUrl: string;
+};
+
 /** One chip-switchable content panel (see MetaAdsSwitcherBlock). Only
  *  `title`/`description` are required — everything else renders only if
- *  present, in a fixed order: kpis -> note -> insight -> funnel -> columns
- *  -> embed(+embedCaption) -> bullets -> gallery. */
+ *  present, in a fixed order: kpis/kpiCards -> note -> insight -> funnel ->
+ *  columns -> embed(+embedCaption) -> bullets -> materials -> gallery.
+ *  `kpiCards` is an alternative to `kpis` with a small note line per card
+ *  (e.g. a delta vs. plan) — use whichever the content calls for, not both.
+ *  `bulletsTitle`/`galleryTitle` add a heading above `bullets`/`gallery`
+ *  when they need one (e.g. "My Role", "Packaging"). */
 export type SwitcherPanel = {
   id: string;
   chipLabel: Localized;
   title: Localized;
   description: Localized;
   kpis?: Stat[];
+  kpiCards?: KpiCard[];
   note?: Localized;
   insight?: Localized;
   funnel?: FunnelStep[];
   columns?: PanelColumns;
   embedUrl?: string;
   embedCaption?: Localized;
+  bulletsTitle?: Localized;
   bullets?: Localized[];
+  materialsTitle?: Localized;
+  materials?: MaterialItem[];
+  galleryTitle?: Localized;
   gallery?: GalleryItem[];
 };
 

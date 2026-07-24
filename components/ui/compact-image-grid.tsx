@@ -46,8 +46,10 @@ export function CompactImageGrid({
   /** 'row' (default): fit all items on one line, scrolling on mobile —
    *  used for the Meta Ads switcher's creative-proof strips. 'grid': a
    *  fixed wrapping grid (2 cols mobile/tablet, 4 desktop) — used for a
-   *  standalone photo gallery like the Featured Case section. */
-  layout?: 'row' | 'grid';
+   *  standalone photo gallery like the Featured Case section. 'split': 1 col
+   *  mobile, 2 cols tablet+ — for a small even-count gallery (e.g. 2 items)
+   *  that should stack on mobile rather than squeeze into 2 tiny columns. */
+  layout?: 'row' | 'grid' | 'split';
 }) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const [mounted, setMounted] = useState(false);
@@ -140,7 +142,9 @@ export function CompactImageGrid({
         className={
           layout === 'grid'
             ? 'grid grid-cols-2 gap-3 lg:grid-cols-4'
-            : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
+            : layout === 'split'
+              ? 'grid grid-cols-1 gap-3 sm:grid-cols-2'
+              : 'grid grid-flow-col auto-cols-[minmax(120px,1fr)] gap-3 overflow-x-auto pb-1 sm:auto-cols-fr sm:overflow-visible'
         }
       >
         {items.map(([src, caption], i) => {

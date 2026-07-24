@@ -13,6 +13,8 @@ import { Stats } from '@/components/Stats';
 import { Funnel } from '@/components/ui/funnel';
 import { LivePreview } from '@/components/ui/live-preview';
 import { CompactImageGrid } from '@/components/ui/compact-image-grid';
+import { KpiCardGrid } from '@/components/ui/kpi-card-grid';
+import { MaterialsGrid } from '@/components/ui/materials-grid';
 import { reveal, viewportOnce, tabSpring } from '@/lib/motion';
 
 function PanelColumnsRow({ panel, lang }: { panel: NonNullable<SwitcherPanel['columns']>; lang: Lang }) {
@@ -53,6 +55,8 @@ function PanelContent({
 
       {panel.kpis && <Stats items={panel.kpis} lang={lang} />}
 
+      {panel.kpiCards && <KpiCardGrid items={panel.kpiCards} lang={lang} />}
+
       {panel.note && <p className="text-[0.85rem] leading-relaxed text-muted">{t(panel.note, lang)}</p>}
 
       {panel.insight && (
@@ -69,10 +73,38 @@ function PanelContent({
         </motion.div>
       )}
 
-      {panel.bullets && <RichList items={panel.bullets} lang={lang} />}
+      {panel.bullets &&
+        (panel.bulletsTitle ? (
+          <div className="liquid-glass rounded-[24px] p-6">
+            <h4 className="mb-4 text-[1.05rem] font-bold tracking-[-0.01em] text-text">
+              {t(panel.bulletsTitle, lang)}
+            </h4>
+            <RichList items={panel.bullets} lang={lang} />
+          </div>
+        ) : (
+          <RichList items={panel.bullets} lang={lang} />
+        ))}
+
+      {panel.materials && panel.materials.length > 0 && (
+        <div>
+          {panel.materialsTitle && (
+            <h4 className="mb-4 text-[1.05rem] font-bold tracking-[-0.01em] text-text">
+              {t(panel.materialsTitle, lang)}
+            </h4>
+          )}
+          <MaterialsGrid items={panel.materials} lang={lang} gridId={panel.id} />
+        </div>
+      )}
 
       {panel.gallery && panel.gallery.length > 0 && (
-        <CompactImageGrid items={panel.gallery} lang={lang} gridId={panel.id} layout={galleryLayout} />
+        <div>
+          {panel.galleryTitle && (
+            <h4 className="mb-4 text-[1.05rem] font-bold tracking-[-0.01em] text-text">
+              {t(panel.galleryTitle, lang)}
+            </h4>
+          )}
+          <CompactImageGrid items={panel.gallery} lang={lang} gridId={panel.id} layout={galleryLayout} />
+        </div>
       )}
     </div>
   );

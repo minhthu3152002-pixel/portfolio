@@ -3085,42 +3085,241 @@
       "sections": [
         {
           "enabled": true,
-          "id": "overview",
+          "id": "university",
+          "eyebrow": {
+            "en": "Personal",
+            "vi": "Personal"
+          },
           "label": {
-            "en": "Overview",
-            "vi": "Tổng quan"
+            "en": "University Projects",
+            "vi": "Dự án Đại học"
           },
           "groups": [
+            {
+              "enabled": true,
+              "title": {
+                "en": "University Projects",
+                "vi": "Dự án Đại học"
+              },
+              "blocks": [
+                {
+                  "type": "text",
+                  "prose": true,
+                  "items": [
+                    {
+                      "en": "A selection of projects from my university years, focused on event organization and brand building.",
+                      "vi": "Một số dự án mình đã thực hiện trong thời gian học đại học, tập trung vào tổ chức sự kiện và xây dựng thương hiệu."
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "enabled": true,
               "title": null,
               "blocks": [
                 {
-                  "type": "text",
-                  "items": [
+                  "type": "metaAdsSwitcher",
+                  "heading": {
+                    "en": "Projects",
+                    "vi": "Dự án"
+                  },
+                  "galleryLayout": "split",
+                  "panels": [
                     {
-                      "en": "A collection of university and self-driven projects showcasing leadership, project management and brand-building skills — including the <b>Cre8Vibe</b> logo design competition and the <b>Brown Delight</b> chocolate branding project.",
-                      "vi": "Tuyển tập các dự án đại học và tự thực hiện, thể hiện năng lực lãnh đạo, quản lý dự án và xây dựng thương hiệu — bao gồm cuộc thi thiết kế logo <b>Cre8Vibe</b> và dự án thương hiệu sô-cô-la <b>Brown Delight</b>."
+                      "id": "cre8vibe",
+                      "chipLabel": "Event · Cre8Vibe",
+                      "title": "Cre8Vibe — Logo Clash",
+                      "description": {
+                        "en": "Cre8Vibe is a logo design competition at HUFLIT, part of the Faculty of Business Administration's Mfest event series. The project was carried out as part of the Event Organization course.",
+                        "vi": "Cre8Vibe là cuộc thi thiết kế logo tại HUFLIT, thuộc chuỗi sự kiện Mfest của Khoa Quản trị Kinh doanh. Dự án được thực hiện trong khuôn khổ môn Tổ chức sự kiện."
+                      },
+                      "kpiCards": [
+                        {
+                          "value": "300",
+                          "label": { "en": "participants", "vi": "người tham gia" },
+                          "note": { "en": "↑ 20% vs. target", "vi": "↑ 20% so với mục tiêu" }
+                        },
+                        {
+                          "value": "+400",
+                          "label": { "en": "followers", "vi": "followers" },
+                          "note": { "en": "Growth in 2 weeks", "vi": "Tăng trong 2 tuần" }
+                        },
+                        {
+                          "value": "↓ 15%",
+                          "label": { "en": "cost", "vi": "chi phí" },
+                          "note": { "en": "Vs. projected budget", "vi": "So với ngân sách dự kiến" }
+                        },
+                        {
+                          "value": "90%",
+                          "label": { "en": "positive feedback", "vi": "positive feedback" },
+                          "note": { "en": "From participants", "vi": "Từ người tham gia" }
+                        }
+                      ],
+                      "columns": {
+                        "leftTitle": { "en": "Challenge", "vi": "Thách thức" },
+                        "leftItems": [
+                          {
+                            "en": "Held full responsibility for everything from objectives, concept, timeline and budget to team assignment, partner coordination and issue handling.",
+                            "vi": "Chịu trách nhiệm toàn diện từ mục tiêu, concept, timeline và ngân sách đến phân công team, phối hợp đối tác và xử lý sự cố."
+                          },
+                          {
+                            "en": "Needed to stand out and attract participants among many student events happening at the same time.",
+                            "vi": "Cần tạo điểm khác biệt và thu hút người tham gia giữa nhiều sự kiện sinh viên diễn ra cùng thời điểm."
+                          }
+                        ],
+                        "rightTitle": { "en": "Solution", "vi": "Giải pháp" },
+                        "rightItems": [
+                          {
+                            "en": "Defined the objectives, concept, timeline and budget; assigned tasks and supervised progress.",
+                            "vi": "Xác định mục tiêu, concept, timeline và ngân sách; phân công công việc và giám sát tiến độ."
+                          },
+                          {
+                            "en": "Built a communication plan covering content, design and promotion to drive registrations.",
+                            "vi": "Xây dựng kế hoạch truyền thông gồm nội dung, thiết kế và quảng bá để thúc đẩy đăng ký."
+                          },
+                          {
+                            "en": "Designed the rules, timeline, judging criteria and scripts for the MC, guests and judging panel.",
+                            "vi": "Thiết kế thể lệ, timeline, tiêu chí chấm điểm và kịch bản cho MC, khách mời và ban giám khảo."
+                          }
+                        ]
+                      },
+                      "bulletsTitle": { "en": "My Role", "vi": "Vai trò của tôi" },
+                      "bullets": [
+                        {
+                          "en": "Developed the competition's concept and format.",
+                          "vi": "Phát triển concept và format cuộc thi."
+                        },
+                        {
+                          "en": "Planned the overall roadmap and tracked execution progress.",
+                          "vi": "Lập kế hoạch tổng thể và theo dõi tiến độ thực hiện."
+                        },
+                        {
+                          "en": "Built the rules, judging criteria and guidance materials.",
+                          "vi": "Xây dựng thể lệ, tiêu chí chấm điểm và tài liệu hướng dẫn."
+                        },
+                        {
+                          "en": "Coordinated with guests, the MC, judges and operations teams.",
+                          "vi": "Phối hợp với khách mời, MC, giám khảo và các nhóm vận hành."
+                        },
+                        {
+                          "en": "Tracked communications, registrations and the participant experience.",
+                          "vi": "Theo dõi truyền thông, đăng ký và trải nghiệm người tham gia."
+                        }
+                      ],
+                      "materialsTitle": "Event Materials",
+                      "materials": [
+                        {
+                          "title": "Training Online",
+                          "subtitle": "Script for guests",
+                          "thumbnail": "/previews/university-event-material-1.png",
+                          "pdfUrl": "/previews/university-event-material-1.pdf"
+                        },
+                        {
+                          "title": "Training Online",
+                          "subtitle": "Script for MC",
+                          "thumbnail": "/previews/university-event-material-2.png",
+                          "pdfUrl": "/previews/university-event-material-2.pdf"
+                        },
+                        {
+                          "title": "Competition Rules",
+                          "subtitle": "Information for participants",
+                          "thumbnail": "/previews/university-event-material-3.png",
+                          "pdfUrl": "/previews/university-event-material-3.pdf"
+                        },
+                        {
+                          "title": "Scoring Criteria",
+                          "subtitle": "Information for judges",
+                          "thumbnail": "/previews/university-event-material-4.png",
+                          "pdfUrl": "/previews/university-event-material-4.pdf"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "brown-delight",
+                      "chipLabel": "Branding · Brown Delight",
+                      "title": "Brown Delight",
+                      "description": {
+                        "en": "Brown Delight is a simulated branding project for a Vietnamese chocolate product aimed at the international market, combining local specialty fruits with packaging inspired by Vietnamese cultural heritage.",
+                        "vi": "Brown Delight là dự án xây dựng thương hiệu giả lập cho một sản phẩm sô-cô-la Việt hướng ra thị trường quốc tế, kết hợp trái cây đặc sản địa phương với bao bì lấy cảm hứng từ di sản văn hóa Việt Nam."
+                      },
+                      "kpiCards": [
+                        {
+                          "value": "8.5/10",
+                          "label": { "en": "Project score", "vi": "Điểm dự án" }
+                        },
+                        {
+                          "value": { "en": "Positive feedback", "vi": "Positive feedback" },
+                          "label": { "en": "From instructor", "vi": "Từ giảng viên" }
+                        }
+                      ],
+                      "columns": {
+                        "leftTitle": { "en": "Challenge", "vi": "Thách thức" },
+                        "leftItems": [
+                          {
+                            "en": "Built a cohesive brand from zero, including concept, brand key, positioning, identity system and marketing plan.",
+                            "vi": "Xây dựng một thương hiệu nhất quán từ con số 0, bao gồm concept, brand key, định vị, hệ thống nhận diện và kế hoạch marketing."
+                          },
+                          {
+                            "en": "Connected the Vietnamese chocolate product to a cultural story that was clear enough and fit the international market direction.",
+                            "vi": "Kết nối sản phẩm sô-cô-la Việt Nam với một câu chuyện văn hóa đủ rõ ràng và phù hợp với định hướng thị trường quốc tế."
+                          }
+                        ],
+                        "rightTitle": { "en": "Solution", "vi": "Giải pháp" },
+                        "rightItems": [
+                          {
+                            "en": "Led the project end-to-end, overseeing strategy, execution and creative direction.",
+                            "vi": "Dẫn dắt dự án từ đầu đến cuối, phụ trách chiến lược, triển khai và định hướng sáng tạo."
+                          },
+                          {
+                            "en": "Researched and built the brand concept, brand key and brand positioning.",
+                            "vi": "Nghiên cứu và xây dựng brand concept, brand key và định vị thương hiệu."
+                          },
+                          {
+                            "en": "Developed an identity system inspired by Vietnamese culture and the local ingredient region.",
+                            "vi": "Phát triển hệ thống nhận diện lấy cảm hứng từ văn hóa Việt và vùng nguyên liệu địa phương."
+                          },
+                          {
+                            "en": "Proposed a brand marketing plan closely aligned with the project's objectives.",
+                            "vi": "Đề xuất kế hoạch marketing thương hiệu bám sát mục tiêu dự án."
+                          }
+                        ]
+                      },
+                      "bulletsTitle": { "en": "My Role", "vi": "Vai trò của tôi" },
+                      "bullets": [
+                        {
+                          "en": "Researched the market and brand direction.",
+                          "vi": "Nghiên cứu thị trường và định hướng thương hiệu."
+                        },
+                        {
+                          "en": "Built the concept, positioning and brand story.",
+                          "vi": "Xây dựng concept, positioning và brand story."
+                        },
+                        {
+                          "en": "Developed the identity system and packaging direction.",
+                          "vi": "Phát triển hệ thống nhận diện và định hướng bao bì."
+                        },
+                        {
+                          "en": "Proposed the communications strategy and marketing plan.",
+                          "vi": "Đề xuất chiến lược truyền thông và kế hoạch marketing."
+                        },
+                        {
+                          "en": "Collaborated with team members to finalize the final deliverable.",
+                          "vi": "Phối hợp cùng các thành viên để hoàn thiện sản phẩm cuối."
+                        }
+                      ],
+                      "galleryTitle": { "en": "Packaging", "vi": "Bao bì sản phẩm" },
+                      "gallery": [
+                        [
+                          "/previews/university-branding-1.png",
+                          { "en": "Product range and packaging system", "vi": "Hệ thống sản phẩm và bao bì" }
+                        ],
+                        [
+                          "/previews/university-branding-2.png",
+                          { "en": "Packaging structure and cultural inspiration", "vi": "Cấu trúc bao bì và cảm hứng văn hóa" }
+                        ]
+                      ]
                     }
-                  ]
-                },
-                {
-                  "type": "stats",
-                  "items": [
-                    [
-                      "300",
-                      {
-                        "en": "participants — Cre8Vibe",
-                        "vi": "người tham gia — Cre8Vibe"
-                      }
-                    ],
-                    [
-                      "8.5/10",
-                      {
-                        "en": "Brown Delight score",
-                        "vi": "điểm Brown Delight"
-                      }
-                    ]
                   ]
                 }
               ]
@@ -3129,282 +3328,27 @@
         },
         {
           "enabled": true,
-          "id": "cre8vibe",
+          "id": "internal-events",
           "label": {
-            "en": "Cre8Vibe Event",
-            "vi": "Sự kiện Cre8Vibe"
+            "en": "Internal Events",
+            "vi": "Sự kiện nội bộ"
           },
           "groups": [
             {
               "enabled": true,
-              "title": null,
-              "blocks": [
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Leader of <b>Cre8Vibe</b> — a logo design competition at HUFLIT — owning the entire organization process from concept to post-event evaluation.",
-                      "vi": "Trưởng ban <b>Cre8Vibe</b> — cuộc thi thiết kế logo tại HUFLIT — phụ trách toàn bộ quá trình tổ chức từ concept đến đánh giá sau sự kiện."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
               "title": {
-                "en": "Challenge",
-                "vi": "Thách thức"
+                "en": "Internal Events",
+                "vi": "Sự kiện nội bộ"
               },
               "blocks": [
                 {
                   "type": "text",
+                  "prose": true,
                   "items": [
                     {
-                      "en": "Full ownership: objectives, concept, timeline, budget, team assignment, partner coordination and issue handling.",
-                      "vi": "Chịu trách nhiệm toàn diện: mục tiêu, concept, timeline, ngân sách, phân công team, phối hợp đối tác và xử lý sự cố."
-                    },
-                    {
-                      "en": "Needed to attract participants in a crowded student-event landscape.",
-                      "vi": "Cần thu hút người tham gia giữa một 'rừng' sự kiện sinh viên."
+                      "en": "Internal activities I helped ideate, plan and execute to strengthen connection and improve the member experience within the organization.",
+                      "vi": "Các hoạt động nội bộ mình tham gia lên ý tưởng, lập kế hoạch và triển khai nhằm tăng kết nối và trải nghiệm của thành viên trong tổ chức."
                     }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
-              "title": {
-                "en": "Solution",
-                "vi": "Giải pháp"
-              },
-              "blocks": [
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Defined objectives, concept, timeline and budget; assigned tasks and supervised the team.",
-                      "vi": "Xác định mục tiêu, concept, timeline và ngân sách; phân công công việc và giám sát team."
-                    },
-                    {
-                      "en": "Built the full communication plan — content, media design and promotion — to drive registrations.",
-                      "vi": "Xây dựng kế hoạch truyền thông đầy đủ — nội dung, thiết kế và quảng bá — để thúc đẩy đăng ký."
-                    },
-                    {
-                      "en": "Designed competition rules, judging criteria, and scripts for MCs and guest trainers.",
-                      "vi": "Thiết kế thể lệ thi, tiêu chí chấm và kịch bản cho MC và khách mời đào tạo."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
-              "title": {
-                "en": "Results",
-                "vi": "Kết quả"
-              },
-              "blocks": [
-                {
-                  "type": "stats",
-                  "items": [
-                    [
-                      "300",
-                      {
-                        "en": "participants (+20% vs target)",
-                        "vi": "người tham gia (+20% so với mục tiêu)"
-                      }
-                    ],
-                    [
-                      "+400",
-                      {
-                        "en": "fanpage followers in 2 weeks",
-                        "vi": "follower fanpage trong 2 tuần"
-                      }
-                    ],
-                    [
-                      "-15%",
-                      {
-                        "en": "vs projected costs",
-                        "vi": "so với chi phí dự kiến"
-                      }
-                    ],
-                    [
-                      "90%",
-                      {
-                        "en": "positive feedback",
-                        "vi": "phản hồi tích cực"
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Attracted <b>300 participants — exceeding target by 20%</b>.",
-                      "vi": "Thu hút <b>300 người tham gia — vượt mục tiêu 20%</b>."
-                    },
-                    {
-                      "en": "Grew the fanpage by 400 followers in two weeks with 3–11% engagement throughout.",
-                      "vi": "Tăng 400 follower cho fanpage trong hai tuần với mức tương tác 3–11% xuyên suốt."
-                    },
-                    {
-                      "en": "Kept the event within budget, cutting projected costs by 15%, with 90% positive participant feedback.",
-                      "vi": "Giữ sự kiện trong ngân sách, cắt giảm 15% chi phí dự kiến, với 90% phản hồi tích cực từ người tham gia."
-                    }
-                  ]
-                },
-                {
-                  "type": "gallery",
-                  "items": [
-                    [
-                      "/assets/event-overview.jpg",
-                      {
-                        "en": "Role & responsibilities",
-                        "vi": "Vai trò & trách nhiệm"
-                      }
-                    ],
-                    [
-                      "/assets/event-results.jpg",
-                      {
-                        "en": "Results & materials",
-                        "vi": "Kết quả & ấn phẩm"
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "enabled": true,
-          "id": "brown-delight",
-          "label": {
-            "en": "Brown Delight Branding",
-            "vi": "Thương hiệu Brown Delight"
-          },
-          "groups": [
-            {
-              "enabled": true,
-              "title": null,
-              "blocks": [
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "<b>Brown Delight</b> is a branding project for a Vietnamese chocolate brand aiming for the global market — chocolate infused with local specialty fruits, and packaging inspired by Vietnamese cultural heritage.",
-                      "vi": "<b>Brown Delight</b> là dự án thương hiệu cho một nhãn sô-cô-la Việt hướng ra thị trường toàn cầu — sô-cô-la kết hợp trái cây đặc sản địa phương, và bao bì lấy cảm hứng từ di sản văn hoá Việt Nam."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
-              "title": {
-                "en": "Challenge",
-                "vi": "Thách thức"
-              },
-              "blocks": [
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Build a cohesive brand from zero: concept, brand key, positioning, identity system and marketing program — all aligned with one cultural story.",
-                      "vi": "Xây dựng một thương hiệu nhất quán từ con số 0: concept, brand key, định vị, hệ thống nhận diện và chương trình marketing — tất cả xoay quanh một câu chuyện văn hoá."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
-              "title": {
-                "en": "Solution",
-                "vi": "Giải pháp"
-              },
-              "blocks": [
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Led the project end-to-end, overseeing strategy, execution and creative direction.",
-                      "vi": "Dẫn dắt dự án từ đầu đến cuối, phụ trách chiến lược, triển khai và định hướng sáng tạo."
-                    },
-                    {
-                      "en": "Researched and executed brand concept, brand key and brand positioning.",
-                      "vi": "Nghiên cứu và xây dựng brand concept, brand key và định vị thương hiệu."
-                    },
-                    {
-                      "en": "Led creative development of the Brand Identity System, including packaging featuring Vietnamese cultural architecture and Dak Lak cocoa origin.",
-                      "vi": "Dẫn dắt phát triển sáng tạo Hệ thống Nhận diện Thương hiệu, gồm bao bì lấy cảm hứng kiến trúc văn hoá Việt và nguồn cacao Đắk Lắk."
-                    },
-                    {
-                      "en": "Proposed and planned a Brand Marketing Program aligned with the set objectives.",
-                      "vi": "Đề xuất và lên kế hoạch Chương trình Marketing Thương hiệu bám sát mục tiêu đề ra."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "enabled": true,
-              "title": {
-                "en": "Results",
-                "vi": "Kết quả"
-              },
-              "blocks": [
-                {
-                  "type": "stats",
-                  "items": [
-                    [
-                      "8.5/10",
-                      {
-                        "en": "project score",
-                        "vi": "điểm dự án"
-                      }
-                    ],
-                    [
-                      "1",
-                      {
-                        "en": "complete identity system",
-                        "vi": "hệ thống nhận diện hoàn chỉnh"
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "type": "text",
-                  "items": [
-                    {
-                      "en": "Achieved a score of <b>8.5/10</b> with positive feedback from the instructor.",
-                      "vi": "Đạt <b>8.5/10</b> với phản hồi tích cực từ giảng viên."
-                    },
-                    {
-                      "en": "Successfully implemented a structured, cohesive branding process from concept to marketing plan.",
-                      "vi": "Triển khai thành công một quy trình xây dựng thương hiệu bài bản, nhất quán từ concept đến kế hoạch marketing."
-                    }
-                  ]
-                },
-                {
-                  "type": "gallery",
-                  "items": [
-                    [
-                      "/assets/brand-overview.jpg",
-                      {
-                        "en": "Brand concept & role",
-                        "vi": "Concept thương hiệu & vai trò"
-                      }
-                    ],
-                    [
-                      "/assets/brand-packaging.jpg",
-                      {
-                        "en": "Packaging details",
-                        "vi": "Chi tiết bao bì"
-                      }
-                    ]
                   ]
                 }
               ]
