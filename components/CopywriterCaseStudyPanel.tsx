@@ -18,10 +18,10 @@ function FrameworkSection({ block, lang }: { block: FrameworkBlock; lang: Lang }
     <div className="flex flex-col gap-4">
       {block.items.map((step, i) => (
         <div key={i}>
-          <p className="mb-1 text-[0.85rem] font-bold text-[var(--pc,theme(colors.accent))]">
+          <p className="mb-1 text-[1.05rem] font-bold text-[var(--pc,theme(colors.accent))]">
             {t(step.label, lang)}
           </p>
-          <p className="text-sm leading-relaxed text-muted">{t(step.text, lang)}</p>
+          <p className="text-base leading-relaxed text-muted">{t(step.text, lang)}</p>
         </div>
       ))}
     </div>

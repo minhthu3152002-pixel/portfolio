@@ -221,9 +221,9 @@ function Clients({ items, lang }: { items: ClientItem[]; lang: Lang }) {
     <div className="mb-10 liquid-glass rounded-[24px] p-6 last:mb-0">
       <div className="flex flex-wrap justify-center gap-8 sm:justify-between">
         {items.map((c, i) => (
-          <div key={i} className="flex w-[140px] flex-col items-center text-center">
+          <div key={i} className="flex w-[160px] flex-col items-center text-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={c.logo} alt={t(c.name, lang)} className="h-20 w-20 object-contain" />
+            <img src={c.logo} alt={t(c.name, lang)} className="h-[160px] w-[160px] object-contain" />
             <p className="mt-3 text-[0.9rem] font-bold leading-snug text-text">{t(c.name, lang)}</p>
             <p className="mt-1 text-[0.78rem] leading-snug text-muted">{t(c.desc, lang)}</p>
           </div>
