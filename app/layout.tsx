@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter, Playfair_Display } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 import { content, t } from '@/lib/content';
 import { Providers } from '@/components/Providers';
 import { Nav } from '@/components/Nav';
@@ -41,6 +42,7 @@ export default function RootLayout({
           {children}
           <Contact />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
