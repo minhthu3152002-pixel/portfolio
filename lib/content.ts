@@ -293,6 +293,13 @@ export type Project = {
   enabled?: boolean;
   id: string;
   title: Localized;
+  /** Small secondary line shown alongside `title` (nav dropdown, homepage
+   *  folder card, detail page header) when a project's real-world name
+   *  differs from its primary display title — e.g. K-Tech College is
+   *  displayed as "Integrated Campaigns" with "K-Tech College" as this
+   *  subtitle. Falls back to `tags[0]` where that was the prior behavior,
+   *  so projects without a `subtitle` are unaffected. */
+  subtitle?: Localized;
   short: Localized;
   tags: Localized[];
   colors: ProjectColors;
@@ -408,6 +415,35 @@ export function pad2(n: number): string {
 /** Enabled sections of a project. */
 export function enabledSections(project: Project): Section[] {
   return project.sections.filter(isEnabled);
+}
+
+/** Kebab-case a string for use as a URL path segment. */
+export function slugify(s: string): string {
+  return s
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '') // strip diacritics (after NFD decomposition)
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+/** URL tab slug for a section, derived from its English label so it stays
+ *  stable regardless of the viewer's UI language — e.g. "Paid channel" ->
+ *  "paid-channel". Used as the `[[...tab]]` path segment. */
+export function sectionSlug(section: Section): string {
+  return slugify(t(section.label, 'en'));
+}
+
+/** Resolve a `[[...tab]]` path segment to its section. Undefined/empty slug
+ *  (root `/project/x`) resolves to the default (first) section; a slug that
+ *  happens to match the first section's own slug (`/project/x/overview`)
+ *  resolves the same way, so both render identically without a redirect.
+ *  Returns undefined only when no enabled section matches — the route
+ *  should 404 in that case. */
+export function sectionBySlug(project: Project, slug: string | undefined): Section | undefined {
+  const sections = enabledSections(project);
+  if (!slug) return sections[0];
+  return sections.find((s) => sectionSlug(s) === slug);
 }
 
 /** Enabled groups of a section. */
