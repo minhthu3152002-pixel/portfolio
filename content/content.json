@@ -863,6 +863,10 @@
       "id": "k-tech",
       "icon": "GraduationCap",
       "title": {
+        "en": "Integrated Campaigns",
+        "vi": "Integrated Campaigns"
+      },
+      "subtitle": {
         "en": "K-Tech College",
         "vi": "K-Tech College"
       },

@@ -98,12 +98,12 @@ export function Nav() {
       return (
         <div className="flex w-max min-w-[190px] flex-col gap-0.5">
           {projects.map((p) => {
-            const first = p.tags[0];
+            const subtitle = p.subtitle ?? p.tags[0];
             return (
               <ProductItem
                 key={p.id}
                 title={t(p.title, lang).split('—')[0].trim()}
-                tag={t(first, lang)}
+                tag={t(subtitle, lang)}
                 href={`/project/${p.id}`}
                 onNavigate={close}
               />

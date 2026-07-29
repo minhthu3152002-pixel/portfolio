@@ -121,7 +121,7 @@ export function GlassShelf() {
           className="no-scrollbar -mx-2 -mb-2 -mt-3 flex cursor-grab snap-x snap-mandatory gap-7 overflow-x-auto px-2 pb-5 pt-3 active:cursor-grabbing"
         >
           {visible.map((p) => {
-            const first = p.tags[0];
+            const subtitle = p.subtitle ?? p.tags[0];
             return (
               <motion.div key={p.id} variants={stackItemTight} className="shrink-0 snap-start">
                 {/* focus ring lives on an unclipped wrapper (clip-path would
@@ -163,7 +163,7 @@ export function GlassShelf() {
                           {t(p.title, lang).split('—')[0].trim()}
                         </p>
                         <p className="mt-1 text-[0.75rem] font-medium text-white/70">
-                          {t(first, lang)}
+                          {t(subtitle, lang)}
                         </p>
                       </div>
                     </Link>
