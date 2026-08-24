@@ -930,36 +930,6 @@
                   ]
                 },
                 {
-                  "type": "text",
-                  "boxed": true,
-                  "prose": true,
-                  "title": {
-                    "en": "2025 - Build awareness",
-                    "vi": "2025 - Xây dựng nhận diện"
-                  },
-                  "items": [
-                    {
-                      "en": "Introduce the program, build credibility and reach the IT community.",
-                      "vi": "Giới thiệu chương trình, tạo độ tin cậy và tiếp cận cộng đồng IT."
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "boxed": true,
-                  "prose": true,
-                  "title": {
-                    "en": "2026 - Drive recruitment outcomes",
-                    "vi": "2026 - Thúc đẩy kết quả tuyển dụng"
-                  },
-                  "items": [
-                    {
-                      "en": "Focus on each JD, channel efficiency, CV quality and conversion to matching/hiring.",
-                      "vi": "Tập trung vào từng JD, hiệu quả kênh, chất lượng CV và conversion đến matching/hiring."
-                    }
-                  ]
-                },
-                {
                   "type": "stats",
                   "title": {
                     "en": "Results (First 3 Months of Season 3)",
